@@ -37,7 +37,7 @@ You'll see *,v files which is RCS archive files under exmanide/ExmanIDE folder. 
 
 ## parsecvs
 
-Unfortunately, this great tool also has chosen wrong git hosting service during the warring states period of git. The hosting service for parsecvs also now in behind of history. So, we have to restore this program from [Gitorious Valhalla](https://gitorious.org/). (Note: Author of this doc also had same mistake for his tizen-toys project known as [sentimental tizen sdk installer](https://github.com/jooncheol/sentimental-tizen-sdk-installer)) Open https://gitorious.org/parsecvs/mainline.git/ and find the snapshot tarball link of latest commit.
+Unfortunately, this great tool also has chosen wrong git hosting service during the warring states period of git. The hosting service for parsecvs also now in behind of history. So, we have to restore this program from [Gitorious Valhalla](https://gitorious.org/). (Note: Author of this doc also had same mistake for his tizen-toys project known as [sentimental tizen sdk installer](https://github.com/jooncheol/sentimental-tizen-sdk-installer/wiki)) Open https://gitorious.org/parsecvs/mainline.git/ and find the snapshot tarball link of latest commit.
 
 ```base
 $ curl -O "https://gitorious.org/parsecvs/mainline.git/?p=parsecvs:mainline.git;a=snapshot;h=HEAD;sf=tgz"
@@ -45,7 +45,7 @@ $ tar -xvf parsecvsmainline-HEAD-bc94e9f.tar.gz
 $ cd parsecvsmainline-HEAD-bc94e9f/
 ```
 
-Somehow, this tool has very deep dependency from the 'git' codebase. You need to take the time machine for finding the exact moment for parsecvs. Luckly, you have a good guide for time travel. Follow follow me.
+Somehow, this tool has very deep dependency from the 'git' codebase. You need to take the time machine for finding the exact moment for parsecvs. Luckly, you have a good guide for time travel who has found right version of depending git branch by 5 times of binary search and build digging. Follow follow me.
 
 ```bash
 $ cd ..
