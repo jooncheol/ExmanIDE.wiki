@@ -154,7 +154,7 @@ Ah, This won't work if your KLDP.net CVS repo has other contributors too. I gues
 
 One more tip - You probably aware that the ,v file (RCS) is text formatted archive. It means you can modify the revision history or the code before it's converted to .git folder. Have a fun. In my case, I was able to modify my old email address in the code to gmail.
 
-# Final step - upload to github
+# Final step - export to github
 
 ```bash
 $ cd ..
@@ -167,4 +167,4 @@ $ git branch -M main # nobody use master/slave in 21c. let's use main instead
 $ git push -u origin main
 ```
 
-Good job! Take a rest old friend!
+Good job! Take a rest old 40s friend!
