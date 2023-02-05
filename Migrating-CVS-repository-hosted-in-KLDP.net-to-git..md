@@ -87,6 +87,8 @@ $ git log
 
 All good? You are lucky! Ready for watching youtube on your Lazyboy chair. You can move jump to final step. Good bye!
 
+(Note, I tried to find the parsecvs project's clone repo for the case Gitorious Valhalla fallen later. It seems available from https://github.com/jeffgarrett/parsecvs I tested snapshot version from Valhalla only. Hope someone can use this great old tool in Valhalla later by reading this doc)
+
 # Step 4 - Convert broken Hangul (Korean character) in your code and version history.
 
 I don't know and remember why but most of ,v file in this old project have combination of UTF-8 and EUC-KR Korean in code and version history in ,v files. It seems that I've written code in ko_kr.EUC-KR era when this project has begun. Then either my development environment or kldp.net hosting system has been switched to ko_kr.UTF-8 env. So, the revision control history in ,v were written in UTF-8 encoding korean strings and also the code itself has mixed UTF-8 and EUC-KR comment string. Looks like I'm facing the worst situation in this restoration journey. The iconv command won't goes well for you. Closed my eyes and use my Udon noodle in my head to try to figure out why I'm seeing '占쏙옙' in my terminal. If you also face this issue, you are lucky again as you have this doc. (or I'm the only guy who was lazy at restoring code archive when the closing of kldp.net has been announced. Also lazied at Korean encoding conversion duty about 15 years ago)
