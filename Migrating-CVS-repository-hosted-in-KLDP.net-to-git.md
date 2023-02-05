@@ -6,7 +6,7 @@ I realized that probably the potential reader of this doc is old Korean develope
 
 # sample project in KLDP.net - ExmanIDE
 
-The ExmanIDE was one of a project that has been maintained between 2002~2004 in KLDP.net CVS hosting space. The archive was still available from http://kldp.net/exmanide/ .
+The ExmanIDE was one of a project that has been maintained between 2002~2004 in KLDP.net CVS hosting space. The archive was still accessible from http://kldp.net/exmanide/ .
 
 ![](https://github.com/jooncheol/ExmanIDE/raw/main/screenshots/exmanide.png)
 
