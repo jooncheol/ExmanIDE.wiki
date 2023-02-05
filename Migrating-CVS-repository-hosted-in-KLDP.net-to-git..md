@@ -87,7 +87,7 @@ $ git log
 
 All good? You are lucky! Ready for watching youtube on your Lazyboy chair. You can move jump to final step. Good bye!
 
-(Note, I tried to find the parsecvs project's clone repo for the case Gitorious Valhalla fallen later. It seems available from https://github.com/jeffgarrett/parsecvs I tested snapshot version from Valhalla only. Hope someone can use this great old tool in Valhalla later by reading this doc)
+(Note, I tried to find the parsecvs project's clone repo for the case Gitorious Valhalla fallen later. It seems a clone repo is available from https://github.com/jeffgarrett/parsecvs . I tested the snapshot tarball of parsecvs from the Valhalla only. So, I can't confirm if this clone repo works. Hope someone will try this oldies tool (but goodies) from the github clone repo later by reading this doc.)
 
 # Step 4 - Convert broken Hangul (Korean character) in your code and version history.
 
