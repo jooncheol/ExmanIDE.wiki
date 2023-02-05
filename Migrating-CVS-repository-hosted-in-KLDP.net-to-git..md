@@ -6,7 +6,7 @@ I realized that probably the potential reader of this doc is old Korean develope
 
 # sample project in KLDP.net - ExmanIDE
 
-The ExmanIDE was one of a project that has been maintained between 2002~2204 in KLDP.net CVS hosting space. The archive was still available from http://kldp.net/exmanide/ .
+The ExmanIDE was one of a project that has been maintained between 2002~2004 in KLDP.net CVS hosting space. The archive was still available from http://kldp.net/exmanide/ .
 
 ![](https://github.com/jooncheol/ExmanIDE/raw/main/screenshots/exmanide.png)
 
@@ -91,7 +91,7 @@ All good? You are lucky! Ready for watching youtube on your Lazyboy chair. You c
 
 I don't know and remember why but most of ,v file in this old project have combination of UTF-8 and EUC-KR Korean in code and version history in ,v files. It seems that I've written code in ko_kr.EUC-KR era when this project has begun. Then either my development environment or kldp.net hosting system has been switched to ko_kr.UTF-8 env. So, the revision control history in ,v were written in UTF-8 encoding korean strings and also the code itself has mixed UTF-8 and EUC-KR comment string. Looks like I'm facing the worst situation in this restoration journey. The iconv command won't goes well for you. Closed my eyes and use my Udon noodle in my head to try to figure out why I'm seeing '占쏙옙' in my terminal. If you also face this issue, you are lucky again as you have this doc. (or I'm the only guy who was lazy at restoring code archive when the closing of kldp.net has been announced. Also lazied at Korean encoding conversion duty about 15 years ago)
 
-Write the conv.py for converting mixed Korean encoding files to UTF-8. (Probably better to use [chardet](https://github.com/chardet/chardet) but follow this quick and dirty way)
+Write the conv.py for converting mixed Korean encoding files to UTF-8. (Probably better to use [chardet](https://github.com/chardet/chardet) but you can follow this quick and dirty way too)
 ```python
 import sys
 def conv_try(buf):
@@ -149,6 +149,8 @@ $ git log
 All good? I guess so. Let' check out this converted local git repo again
 
 Ah, This won't work if your KLDP.net CVS repo has other contributors too. I guess you need handicraft work by using 'git rebase'. Please share your experience later here.
+
+One more tip - You probably aware that the ,v file (RCS) is text formatted archive. It means you can modify the revision history or the code before it's converted to .git folder. Have a fun. In my case, I was able to modify my old email address in the code to gmail.
 
 # Final step - upload to github
 
